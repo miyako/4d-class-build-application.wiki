@@ -22,8 +22,6 @@ Next, fully extract the .pkg using the CLI
 
 Now right-click on CLTools_Executables.pkg to open package content.
 
-
-
 Find 
 
 * CLTools_Executables.pkg/Payload/Library/Developer/CommandLineTools/usr/bin/notarytool
@@ -31,3 +29,9 @@ Find
 and move it to 
 
 * /Library/Developer/CommandLineTools/usr/bin/notarytool
+
+Now Xcode can find `notarytool`
+
+```
+xcrun --find notarytool
+```
