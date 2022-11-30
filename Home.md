@@ -35,3 +35,5 @@ Now Xcode can find `notarytool`
 ```
 xcrun --find notarytool
 ```
+
+The tool is compatible with Catalina. However you need to execute it directly, not via `xcrun`, because `xcrun` checks the OS version.
