@@ -6,6 +6,8 @@
 
 However you can extract the SDK out of Command Line Tools.pkg. 
 
+https://developer.apple.com/forums/thread/712665
+
 First, copy the .pkg out of the .dmg.
 
 <img width="341" alt="" src="https://user-images.githubusercontent.com/1725068/204774236-a4b67d0b-ed8d-4230-a84f-cf5b59aee687.png">
@@ -19,3 +21,13 @@ Next, fully extract the .pkg using the CLI
 ```
 
 Now right-click on CLTools_Executables.pkg to open package content.
+
+
+
+Find 
+
+* CLTools_Executables.pkg/Payload/Library/Developer/CommandLineTools/usr/bin/notarytool
+
+and move it to 
+
+* /Library/Developer/CommandLineTools/usr/bin/notarytool
